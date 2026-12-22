@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://cmontmeny.github.io/cmontmeny-publii/sitemap.xml
